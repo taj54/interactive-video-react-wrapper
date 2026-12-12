@@ -53,7 +53,7 @@
   "bugs": {
     "url": "https://github.com/interactive-video-labs/interactive-video-react-wrapper/issues"
   },
-  "packageManager": "pnpm@12.26.0",
+  "packageManager": "pnpm@12.29.0",
   "peerDependencies": {
     "@interactive-video-labs/core": "^0.3.4",
     "react": ">=17.0.0 || >=18.0.0",
@@ -62,7 +62,7 @@
   "dependencies": {
     "@typescript/native": "npm:typescript@^7.0.2",
     "@vitejs/plugin-react": "^6.3.1",
-    "jsdom": "^31.0.1",
+    "jsdom": "^31.2.0",
     "tsup": "^9.0.0",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
     "vitest": "^5.1.2"
