@@ -1,3 +1,21 @@
+## v0.3.2 2026-12-12
+
+### Changed
+
+- Merge pull request #181 from taj54/main
+- main' into main
+- Merge pull request #180 from taj54/main
+- improve code structure for readability and maintainability
+- update dependencies and lockfile
+- Merge pull request #179 from taj54/main
+- isolate token refresh and expiry logic
+- Merge pull request #178 from taj54/refactor/extract-player-event-registration
+- extract player event registration
+
+### Fixed
+
+- update image and video URLs in README for correct asset paths
+
 ## v0.3.1 2026-12-08
 
 ### Added
