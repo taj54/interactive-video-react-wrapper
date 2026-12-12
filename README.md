@@ -1,7 +1,7 @@
 # @interactive-video-labs/react
 
 <p align="center">
-  <img src="https://interactive-video-labs.github.io/assets/logo.svg" width="200px" alt="Interactive Video Labs Logo" />
+  <img src="https://interactive-video-labs.github.io/img/logo.svg" width="200px" alt="Interactive Video Labs Logo" />
 </p>
 <p align="center">
   <img src="https://img.shields.io/npm/v/@interactive-video-labs/react" alt="NPM Version" />
@@ -92,12 +92,12 @@ const MyVideoPlayer = () => {
                   {
                     level: 'Segment A',
                     video:
-                      'https://interactive-video-labs.github.io/assets/sample-interaction-1.mp4',
+                      'https://interactive-video-labs.github.io/video/sample-video/sample-interaction-1.mp4',
                   },
                   {
                     level: 'Segment B',
                     video:
-                      'https://interactive-video-labs.github.io/assets/sample-interaction-2.mp4',
+                      'https://interactive-video-labs.github.io/video/sample-video/sample-interaction-2.mp4',
                   },
                 ],
               },
